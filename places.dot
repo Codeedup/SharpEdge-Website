@@ -18,15 +18,21 @@ digraph G {
     
     law [label = "how AI will shape law";shape = "square";];
     env [label = "Enivornmental impacts in Holbron";shape = "square";];
-    place [label = "still add";shape = "square";];
+    place [label = "charles dickens musuem";shape = "square";];
+    place2 [label = "Shaftesbury Theater";shape = "square";];
     
-    ex [label = "example";shape = "square";];
+    ex [label = "royal court of justice";shape = "square";];
+    
     
     Holborn -> trends;
     Holborn -> stories;
     Holborn -> places;
     
+    
+    
     trends -> law;
     stories -> env;
     places -> place;
+    places -> ex;
+    places -> place2;
 }
