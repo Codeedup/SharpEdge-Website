@@ -1,0 +1,30 @@
+digraph G {
+    splines = "FALSE";
+    
+    
+    
+    /**
+     * Entities
+     */
+    stories [label = "stories";shape = "square";];
+    
+    trends [label = "trends";shape = "square";];
+    /**
+     * Relationships
+     */
+    
+    places [label = "places";shape = "square";];
+    Holborn [label = "Holborn";shape = "circle";];
+    
+    law [label = "how AI will shape law";shape = "square";];
+    env [label = "Enivornmental impacts in Holbron";shape = "square";];
+    place [label = "still add";shape = "square";];
+    
+    Holborn -> trends;
+    Holborn -> stories;
+    Holborn -> places;
+    
+    trends -> law;
+    stories -> env;
+    places -> place;
+}
