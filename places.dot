@@ -20,6 +20,8 @@ digraph G {
     env [label = "Enivornmental impacts in Holbron";shape = "square";];
     place [label = "still add";shape = "square";];
     
+    ex [label = "example";shape = "square";];
+    
     Holborn -> trends;
     Holborn -> stories;
     Holborn -> places;
