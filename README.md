@@ -1,2 +1,2 @@
 # DDA_Group_Project
-This is the repository for Darran, Dylan, Ali, and Brayan's group project on the future of Holborn
+This is the repository for Darran, Dylan, Emre, Ella and Brayan's group project on the future of Holborn

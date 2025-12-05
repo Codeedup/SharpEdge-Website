@@ -1,0 +1,139 @@
+body {
+    background-color: /*light-dark rgb(237, 236, 232)*/ #21211f ; 
+
+    font-family: "Homenaje",Arial;
+    
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background: #21211f;
+}
+
+.logo:hover{
+    background-color: aliceblue;
+}
+
+.logo {
+    font-weight: 700;
+    text-decoration: none;
+    font-size: xx-large;
+    color:#cf2727
+}
+
+
+a:hover {
+    background-color: #cf2727;
+}
+
+
+
+.nav-links {
+  list-style: none;
+  display: flex;         
+  gap: 1rem;            
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 800;
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+}
+
+li{
+    text-align: right;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    display: flex;
+    padding: 0;
+    justify-content: center;
+}
+
+h2 {
+    color: #cf2727;
+    text-align: center;
+}
+
+p {
+    color:aliceblue;
+}
+
+a {
+    color:aliceblue;
+}
+
+b {
+    color:#cf2727;
+}
+
+#text {
+    color:aliceblue;
+}
+
+
+/* :root{
+    color-scheme: light dark;
+}     */
+
+footer {
+    background-color: #21211f;
+    border-top: 1px solid aliceblue;
+    color: #cf2727;
+    height: 100px;
+}
+
+footer p {
+    color:aliceblue;
+    text-align: center;
+}
+
+#img1:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+#img2:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+#img4:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+.scroller-inner{
+    display: inline-flex; gap: 2rem;
+    animation: scroll 20s linear infinite;
+}
+
+.scroller-item{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #000000;
+    text-transform: uppercase;
+    display: flex;
+    gap: 1rem;
+}
