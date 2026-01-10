@@ -11,6 +11,11 @@ header{
     z-index: 1000;
 }
 
+#logoImg {
+    width: 300px;
+    height: 200px;
+}
+
 .top-nav {
   display: flex;
   justify-content: space-between; 
@@ -19,7 +24,7 @@ header{
   background: #21211f;
 }
 
-.logo:hover{
+.logoImg:hover{
     background-color: aliceblue;
 }
 
@@ -136,4 +141,13 @@ footer p {
     text-transform: uppercase;
     display: flex;
     gap: 1rem;
+}
+
+.groupPhoto{
+    display: block;
+    margin: 0 auto;
+}
+
+.aboutMain{
+    background-color:#4a4a46 ;
 }
