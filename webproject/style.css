@@ -2,6 +2,8 @@ body {
     background-color: /*light-dark rgb(237, 236, 232)*/ #21211f ; 
 
     font-family: "Homenaje",Arial;
+    margin: 0;
+    padding: 0;
     
 }
 
@@ -9,11 +11,13 @@ header{
     position: sticky;
     top: 0;
     z-index: 1000;
+
 }
 
-#logoImg {
-    width: 300px;
-    height: 200px;
+.logoImg {
+    width: auto;
+    height: 80px;
+    display: block;
 }
 
 .top-nav {
@@ -36,7 +40,7 @@ header{
 }
 
 
-a:hover {
+.nav-links a:hover {
     background-color: #cf2727;
 }
 
@@ -119,9 +123,11 @@ footer p {
     transition: transform 0.3s;
 }
 
-#img2:hover {
-    transform: scale(1.1);
-    transition: transform 0.3s;
+
+.articleone {
+    height: 320px;
+    width: auto;
+    display: block;
 }
 
 #img4:hover {
@@ -150,4 +156,51 @@ footer p {
 
 .aboutMain{
     background-color:#4a4a46 ;
+}
+
+.article1 h2{
+    text-align: left;
+}
+
+.article1 {
+    margin: 5px;
+    padding: 5px;
+}
+
+.main-row{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.main-img{
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  display: block;
+}
+
+
+.main-right{
+    padding-top: 4rem;
+    min-width: 0;
+}
+
+.main-left{
+    min-width: 0;
+}
+
+.quote{
+    color: aliceblue;
+    font-size: 2rem;
+    line-height: 1.2;
+    font-weight: 700;
+    margin: 0;
+}
+
+.article1{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
 }
