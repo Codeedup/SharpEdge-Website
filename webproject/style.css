@@ -2,8 +2,8 @@ body {
     background-color: /*light-dark rgb(237, 236, 232)*/ #21211f ; 
 
     font-family: "Homenaje",Arial;
-    margin: 0;
-    padding: 0;
+    margin: auto 0;
+    padding: 8px;
     
 }
 
@@ -154,9 +154,6 @@ footer p {
     margin: 0 auto;
 }
 
-.aboutMain{
-    background-color:#4a4a46 ;
-}
 
 .article1 h2{
     text-align: left;
@@ -205,4 +202,52 @@ footer p {
     line-height: 1.8;
 }
 
+h3 {
+    color: aliceblue;
+}
 
+
+.mixed-feed {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem
+}
+
+.teaser {
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+    padding: 1.25 rem;
+    border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+.teaser img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.teaser-text h3 {
+    margin: .025rem;
+
+}
+
+.teaser-text p {
+    margin: 0 0 0 .75rem 0;
+    line-height: 1.4; 
+}
+
+.tag{
+    color: #cf2727;
+    display: inline-block;
+    font-size: 0.75rem;
+}
+
+.teaser:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+/* .teaser:nth-child(odd) .teaser-text{
+    text-align: left;
+} */
