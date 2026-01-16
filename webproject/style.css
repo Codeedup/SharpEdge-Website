@@ -248,6 +248,10 @@ h3 {
     flex-direction: row-reverse;
 }
 
+.stories-page > .teaser {
+  flex-direction: row;
+}
+
 /* .teaser:nth-child(odd) .teaser-text{
     text-align: left;
 } */
