@@ -255,3 +255,15 @@ h3 {
 /* .teaser:nth-child(odd) .teaser-text{
     text-align: left;
 } */
+
+.brayan-link img {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.brayan-link img:hover {
+    transform: scale(1.02); /* Slight zoom in */
+    opacity: 0.8;           /* Slight fade */
+    border-color: #424242;  /* Turns the border red on hover */
+}
+
