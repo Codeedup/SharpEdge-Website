@@ -120,10 +120,6 @@ footer p {
     text-align: center;
 }
 
-#img1:hover {
-    transform: scale(1.1);
-    transition: transform 0.3s;
-}
 
 
 .articleone {
@@ -132,10 +128,7 @@ footer p {
     display: block;
 }
 
-#img4:hover {
-    transform: scale(1.05);
-    transition: transform 0.3s;
-}
+
 
 .scroller-inner{
     display: inline-flex; gap: 2rem;
@@ -220,7 +213,9 @@ h3 {
     gap: 1.25rem;
     align-items: center;
     padding: 1.25 rem;
-    border-bottom: 1px solid rgb(255, 255, 255);
+    border-bottom: 2.5px solid rgb(255, 255, 255);
+    padding-bottom: 2px;
+    padding-top: 2px;
 }
 
 .teaser img {
@@ -254,20 +249,11 @@ h3 {
   flex-direction: row;
 }
 
-/* .teaser:nth-child(odd) .teaser-text{
-    text-align: left;
-} */
-
 .brayan-link img {
     transition: transform 0.3s ease, opacity 0.3s ease;
     cursor: pointer;
 }
 
-.brayan-link img:hover {
-    transform: scale(1.02); /* Slight zoom in */
-    opacity: 0.8;           /* Slight fade */
-    border-color: #424242;  /* Turns the border red on hover */
-}
 
 .page-home h3 {
     text-align: center;
@@ -284,14 +270,7 @@ h3 {
   gap: 1rem;
 }
 
-.signal-card{
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
+
 
 .signal-card:hover{
   transform: translateY(-2px);
@@ -319,4 +298,37 @@ h3 {
 
 .trendBody h3 {
     color: #cf2727;
+}
+
+.signal-title {
+  display: inline-block;       
+  background: aliceblue;           
+  color: #111;
+  padding: 0.5rem 0.85rem;    
+  border-radius: 999px;     
+  border: 1px solid rgba(0,0,0,0.10);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;               
+}
+
+
+.aboutMain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+.aboutMain p {
+    margin-top: 1rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.teaser img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.10);
+
 }
