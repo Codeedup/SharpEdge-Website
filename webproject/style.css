@@ -397,17 +397,17 @@ h3 {
 }
 
 .carousel-progress {
-  width: 66vw;             /* match your carousel width */
-  margin: 8px auto 0;      /* center + spacing */
+  width: 66vw;            
+  margin: 8px auto 0;      
   display: flex;
-  gap: 22px;               /* space between segments */
+  gap: 22px;               
   justify-content: center;
 }
 
 .carousel-progress button {
-  flex: 1;                 /* all segments equal width */
+  flex: 1;                 
   height: 4px;
-  background: rgba(240, 248, 255, 0.25);  /* light grey */
+  background: rgba(240, 248, 255, 0.25); 
   border: none;
   border-radius: 999px;
   padding: 0;
@@ -416,5 +416,8 @@ h3 {
 }
 
 .carousel-progress button.active {
-  background: aliceblue;   /* active segment color */
+  background: aliceblue;   
 }
+
+.carousel-progress button { height: 3px; }
+
