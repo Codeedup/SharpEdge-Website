@@ -395,3 +395,26 @@ h3 {
   font-size: x-large;
   margin-top: 5px;
 }
+
+.carousel-progress {
+  width: 66vw;             /* match your carousel width */
+  margin: 8px auto 0;      /* center + spacing */
+  display: flex;
+  gap: 22px;               /* space between segments */
+  justify-content: center;
+}
+
+.carousel-progress button {
+  flex: 1;                 /* all segments equal width */
+  height: 4px;
+  background: rgba(240, 248, 255, 0.25);  /* light grey */
+  border: none;
+  border-radius: 999px;
+  padding: 0;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.carousel-progress button.active {
+  background: aliceblue;   /* active segment color */
+}

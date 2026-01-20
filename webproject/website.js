@@ -20,3 +20,35 @@ function scrollCarousel(distance) {
         container.scrollBy({ left: distance, behavior: 'smooth' });
     }
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+  const container = document.getElementById("scroll-container");
+  const items = container.querySelectorAll(".carousel-item");
+  const progress = document.getElementById("carousel-progress");
+
+  items.forEach((_, i) => {
+    const seg = document.createElement("button");
+    seg.setAttribute("aria-label", `Go to slide ${i + 1}`);
+    seg.addEventListener("click", () => {
+      const gap = parseFloat(getComputedStyle(container).gap) || 0;
+      const step = items[0].getBoundingClientRect().width + gap;
+      container.scrollTo({ left: i * step, behavior: "smooth" });
+    });
+    progress.appendChild(seg);
+  });
+
+  function updateProgress() {
+    const gap = parseFloat(getComputedStyle(container).gap) || 0;
+    const step = items[0].getBoundingClientRect().width + gap;
+    const index = Math.round(container.scrollLeft / step);
+
+    [...progress.children].forEach((seg, i) => {
+      seg.classList.toggle("active", i === index);
+    });
+  }
+
+  container.addEventListener("scroll", () => requestAnimationFrame(updateProgress));
+  window.addEventListener("resize", updateProgress);
+
+  updateProgress();
+});
