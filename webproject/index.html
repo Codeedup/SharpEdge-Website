@@ -9,16 +9,15 @@
     </head>
     
 
-    <!--TODO: Generate correct images for stories-->
     <!--TODO: Maybe add different colors for pages?-->
-    <!--TODO: Decide to use zoom or enlarge-->
+
 
     <body class="page-home"> 
         
      <header>
         <nav class="top-nav">
             <a href="index.html">
-                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="SharpEdge Logo">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg">
             </a>
 
 
@@ -37,36 +36,49 @@
     </h2>
 
         <!-- TODO add functioning carousel-->
-        <!--TODO: create spot for title of story under the image -->
          <!-- TODO: move all of the style from this into the style.css sheet-->
-<div class="carousel-nav-wrapper" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;">
+<div class="carousel-nav-wrapper">
     
-    <button class="arrow-btn" onclick="document.getElementById('scroll-container').scrollBy({left: -340, behavior: 'smooth'})" style="background: none; border: none; color: #ff0000; font-size: 35px; cursor: pointer; flex-shrink: 0;">&#10094;</button>
+    <button class="arrow-btn" onclick="document.getElementById('scroll-container').scrollBy({left: -900, behavior: 'smooth'})">
+        &#10094;
+    </button>
 
-    <div id="scroll-container" style="display: flex; gap: 40px; overflow: hidden; scroll-behavior: smooth; width: 680px; padding: 10px 0; align-items: flex-start;">
+    <div id="scroll-container" class="scroll-container">
         
-        <div class="carousel-item" style="text-align: center; flex-shrink: 0;">
-            <img id="img1" src="https://placehold.co/300x300" border="5">
-            <p style="color: white; font-family: 'Homenaje'; margin-top: 5px;">STORY 1</p>
+        <div class="carousel-item">
+            <a href="AIlaw.html"><img id="img1" src="images/ai-judge.png" alt="Story 1 image"></a>
+            <p>There is an AI Lawyer crisis happening right now</p>
         </div>
         
-        <div class="carousel-item" style="text-align: center; flex-shrink: 0;">
+        <div class="carousel-item">
             <a href="article1.html">
-                <img id="img2" class="articleone" src="images/article1.png" border="5" alt="Image of robots working in a museum">
+                <img id="img2"  src="images/article1.png" alt="Read: robots working in a museum">
             </a>
-            <p style="color: white; font-family: 'Homenaje'; margin-top: 5px;">HUMANOID ROBOTS IN THE MUSEUM</p>
+            <p>HUMANOID ROBOTS IN THE MUSEUM</p>
         </div>
 
-        <div class="carousel-item" style="text-align: center; flex-shrink: 0;">
-            <a href="CleanView.html" target="_blank" class="brayan-link">
-                <img id="img3" src="images/bin.png" border="5" width="300" height="300" alt="Brayan's Story">
+        <div class="carousel-item">
+            <a href="CleanView.html"  class="brayan-link">
+                <img id="img3" src="images/bin.png" alt="Read: cleanview: smart bins">
             </a>
-            <p style="color: white; font-family: 'Homenaje'; margin-top: 5px;">CLEAN VIEW: SMART BINS</p>
+            <p>CLEAN VIEW: SMART BINS</p>
+        </div> 
+
+        <div class="carousel-item">
+            <a href="inns.html"  class="brayan-link">
+                <img id="img3" src="images/inns.jpg" alt="Read: The Inns of Court">
+            </a>
+            <p>The Inns of Court</p>
         </div> 
     </div>
 
-    <button class="arrow-btn" onclick="document.getElementById('scroll-container').scrollBy({left: 340, behavior: 'smooth'})" style="background: none; border: none; color: #ff0000; font-size: 35px; cursor: pointer; flex-shrink: 0;">&#10095;</button>
+    <button class="arrow-btn" onclick="document.getElementById('scroll-container').scrollBy({left: 900, behavior: 'smooth'})">
+        &#10095;
+    </button>
 </div>
+
+
+
             <h3>
                 <b>SharpEdge:</b> Connecting Holborn and tech, every day  
             </h3>
@@ -76,7 +88,7 @@
                 <h2>Newest</h2>
 
                 <article class="teaser">
-                    <a href="article1.html"><img src="images/article1.png" alt="humanoid robots in an exhibition"></a>
+                    <a href="article1.html"><img src="images/article1.png" alt="Read: humanoid robots in an exhibition"></a>
                     <div class="teaser-text">
                         <span class="tag">STORY</span>
                             <h3>Soane museum moves towards humanoid robot installations </h3>
@@ -87,7 +99,7 @@
 
                  <article class="teaser">
                     <a href="soanemuseum.html">
-                        <img src="images/Soane_Museum.webp" alt="shot of a clutter museum wall">
+                        <img src="images/Soane_Museum.webp" alt="Read: Sir john Soane's Museum">
                     </a>
                         <div class="teaser-text">
                         <span class="tag">PLACE</span>
@@ -98,7 +110,7 @@
                 </article>
 
                 <article class="teaser">
-                    <a href="TODO"><img src="images/article2.png" alt="clutter underground platfrom with drones flying up ahead"></a>
+                    <a href="TODO"><img src="images/article2.png" alt="Read: drones in the tube"></a>
                     <div class="teaser-text">
                         <span class="tag">STORY</span>
                             <h3>Drones in the tube !</h3>
@@ -108,7 +120,7 @@
                 </article>
 
                  <article class="teaser">
-                   <a href="CleanView.html"> <img src="images/bin.png" alt="clutter underground platfrom with drones flying up ahead"></a>
+                   <a href="CleanView.html"> <img src="images/bin.png" alt="Read: Cleanview: smart bins"></a>
                     <div class="teaser-text">
                         <span class="tag">STORY</span>
                             <h3>Clean View: The Future of Holborn’s Streets </h3>
@@ -118,7 +130,7 @@
                 </article>
 
                 <article class="teaser">
-                    <a href="robot-trend.html"><img src="images/robot-trend.png" alt="clutter underground platfrom with drones flying up ahead"> </a>
+                    <a href="robot-trend.html"><img src="images/robot-trend.png" alt="Read: Robots are everywhere"> </a>
                     <div class="teaser-text">
                         <span class="tag">TREND</span>
                             <h3>Robots are everywhere </h3>
