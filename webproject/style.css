@@ -112,16 +112,13 @@ footer {
     background-color: #21211f;
     border-top: 1px solid aliceblue;
     color: #cf2727;
-    height: 100px;
-}
-
-footer div {
-    padding-bottom: 10px;
+    padding: 1rem 0.75rem;
 }
 
 footer p {
     color:aliceblue;
     text-align: center;
+    margin: 0;
 }
 
 
@@ -428,8 +425,64 @@ h3 {
 
 .carousel-progress button { height: 3px; }
 
+.accessibility-bar,
+.accessiblity {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.75rem;
+}
+
+.accessibility-controls {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.keyboard-shortcuts {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+}
+
 .keyboard-shortcuts a {
-    display: block;
+    display: inline-flex;
+    align-items: center;
     text-decoration: none;
-    
+    color: aliceblue;
+    padding: 0.25rem 0.4rem;
+}
+
+.keyboard-shortcuts a:hover {
+    text-decoration: underline;
+}
+
+#increase-font,
+#decrease-font {
+    background-color: #cf2727;
+    color: aliceblue;
+    border: none;
+    border-radius: 0;
+    width: 44px;
+    height: 44px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    display: inline-block;
+}
+
+#increase-font:hover,
+#decrease-font:hover {
+    transform: scale(1.1);
+    background-color: #b02020;
+}
+
+#increase-font:focus-visible,
+#decrease-font:focus-visible {
+    outline: 2px solid aliceblue;
+    outline-offset: 2px;
 }
