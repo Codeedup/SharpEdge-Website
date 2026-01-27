@@ -115,6 +115,10 @@ footer {
     height: 100px;
 }
 
+footer div {
+    padding-bottom: 10px;
+}
+
 footer p {
     color:aliceblue;
     text-align: center;
@@ -423,3 +427,9 @@ h3 {
 }
 
 .carousel-progress button { height: 3px; }
+
+.keyboard-shortcuts a {
+    display: block;
+    text-decoration: none;
+    
+}

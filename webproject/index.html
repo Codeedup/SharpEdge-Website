@@ -149,17 +149,40 @@
              
         <footer>
             <b>Accesiblity Features:</b>
-            <p >Here we'll add a links to our github, about page, and apply all the acceesiblity features: <br />
-                Size of text <br />
-                Switching between light and dark mode <br />
-                A guide on how to use the keyboard features <br />
-                Add the about link
-            
-            </p>
-            <p>
-               <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project"> https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project </a>
-            </p>
+            <div class="accessiblity">
+                <!--TODO: Center the buttons and style them red -->
+                <button type="button" id="increase-font">Aa+</button>
+                <button type="button" id="decrease-font">Aa-</button>
+
+                <div class="keyboard-shortcuts">
+                    <p><a href="index.html" accesskey="h">Home (Alt + H)</a> </p>
+                    <p><a href="trends.html" accesskey="t">Trends (Alt + T)</a> </p>
+                    <p><a href="stories.html" accesskey="s">Stories (Alt + S)</a></p> 
+                    <p><a href="places.html" accesskey="p">Places (Alt + P)</a></p> 
+                    <p><a href="about.html" accesskey="a">About (Alt + A)</a></p>
+                    <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project"><p>Link to our GitHub </p></a>
+                </div>
+            </div>
         </footer>
+
+        <script>
+        let fontSize = 100; // starting font size (%)
+
+        document.getElementById("increase-font").addEventListener("click", function () {
+            if (fontSize < 150) {
+                fontSize += 10;
+                document.documentElement.style.fontSize = fontSize + "%";
+            }
+        });
+
+        document.getElementById("decrease-font").addEventListener("click", function () {
+            if (fontSize > 80) {
+                fontSize -= 10;
+                document.documentElement.style.fontSize = fontSize + "%";
+            }
+
+        });
+    </script>
 
     </body>
 </html>

@@ -52,3 +52,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateProgress();
 });
+
+
+let currentFontSize = 100; // percentage
+
+function increaseFontSize() {
+  if (currentFontSize < 150) {
+    currentFontSize += 10;
+    document.documentElement.style.fontSize = currentFontSize + "%";
+    localStorage.setItem("fontSize", currentFontSize);
+  }
+}
+
+function decreaseFontSize() {
+  if (currentFontSize > 80) {
+    currentFontSize -= 10;
+    document.documentElement.style.fontSize = currentFontSize + "%";
+    localStorage.setItem("fontSize", currentFontSize);
+  }
+}
+
+// Load saved font size on page load
+window.addEventListener("DOMContentLoaded", () => {
+  const savedSize = localStorage.getItem("fontSize");
+  if (savedSize) {
+    currentFontSize = savedSize;
+    document.documentElement.style.fontSize = currentFontSize + "%";
+  }
+});
