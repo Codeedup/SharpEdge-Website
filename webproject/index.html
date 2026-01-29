@@ -1,24 +1,24 @@
 <!DOCTYPE html> 
-<html>
+<html lang="en">
     <head>
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
         <meta charset="UTF-8">
         <title>SharpEdge</title>
         <meta name ="viewport" content= "width=device-width, initial-scale=1">
+        <script src="website.js" defer> </script>
     </head>
     
 
-    <!--TODO: Generate correct images for stories-->
-    <!--TODO: Maybe add different colors for pages?-->
-    <!--TODO: Decide to use zoom or enlarge-->
+    
+
 
     <body class="page-home"> 
         
      <header>
         <nav class="top-nav">
             <a href="index.html">
-                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="SharpEdge Logo">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg">
             </a>
 
 
@@ -36,25 +36,62 @@
         Top Stories and more!
     </h2>
 
-        <!-- TODO add functioning carousel-->
-         <!--TODO: create spot for title of story under the image -->
-         <!-- TODO: move all of the style from this into the style.css sheet-->
-            <div  id="img" style="display: flex; justify-content: center; align-items: center; gap: 40px; margin-bottom: 20px;">
-                <img id="img1" src="https://placehold.co/300x300" border="5">
-                <a href="article1.html"><img id="img2" class="articleone" src="images/article1.png" border="5" alt="Image of robots working in a museum"></a>
-                <img id= "img3"src="https://placehold.co/300x300" border="5">   
-            </div>
+
+
+<div class="carousel-nav-wrapper">
+    
+    <button class="arrow-btn" onclick="document.getElementById('scroll-container').scrollBy({left: -900, behavior: 'smooth'})">
+        &#10094;
+    </button>
+
+    <div id="scroll-container" class="scroll-container">
+        
+        <div class="carousel-item">
+            <a href="AIlaw.html"><img id="img1" src="images/ai-judge.png" alt="Story 1 image"></a>
+            <p>There is an AI Lawyer crisis happening right now</p>
+        </div>
+        
+        <div class="carousel-item">
+            <a href="article1.html">
+                <img id="img2"  src="images/article1.png" alt="Read: robots working in a museum">
+            </a>
+            <p>HUMANOID ROBOTS IN THE MUSEUM</p>
+        </div>
+
+        <div class="carousel-item">
+            <a href="CleanView.html"  class="brayan-link">
+                <img id="img3" src="images/bin.png" alt="Read: cleanview: smart bins">
+            </a>
+            <p>CLEAN VIEW: SMART BINS</p>
+        </div> 
+
+        <div class="carousel-item">
+            <a href="inns.html"  class="brayan-link">
+                <img id="img3" src="images/inns.jpg" alt="Read: The Inns of Court">
+            </a>
+            <p>The Inns of Court</p>
+        </div> 
+    </div>
+
+    <button class="arrow-btn" onclick="document.getElementById('scroll-container').scrollBy({left: 900, behavior: 'smooth'})">
+        &#10095;
+    </button>
+</div>
+
+<div class="carousel-progress" id="carousel-progress"></div>
+
+
 
             <h3>
                 <b>SharpEdge:</b> Connecting Holborn and tech, every day  
             </h3>
 
-            <!--TODO: Add 4-5 teaser stories-->
+
             <section class="mixed-feed">
                 <h2>Newest</h2>
 
                 <article class="teaser">
-                    <a href="article1.html"><img src="images/article1.png" alt="humanoid robots in an exhibition"></a>
+                    <a href="article1.html"><img src="images/article1.png" alt="Read: humanoid robots in an exhibition"></a>
                     <div class="teaser-text">
                         <span class="tag">STORY</span>
                             <h3>Soane museum moves towards humanoid robot installations </h3>
@@ -64,41 +101,89 @@
                 </article>
 
                  <article class="teaser">
-                    <img src="images/Soane_Museum.webp" alt="shot of a clutter museum wall">
-                    <div class="teaser-text">
+                    <a href="soanemuseum.html">
+                        <img src="images/Soane_Museum.webp" alt="Read: Sir john Soane's Museum">
+                    </a>
+                        <div class="teaser-text">
                         <span class="tag">PLACE</span>
                             <h3>Sir John Soane's Museum </h3>
                             <p>Holborn's most unique and Maximalist museum </p>
-                            <a href="TODO">Read more →</a>
+                            <a href="soanemuseum.html">Read more →</a>
                     </div>
                 </article>
 
                 <article class="teaser">
-                    <img src="images/article2.png" alt="clutter underground platfrom with drones flying up ahead">
+                    <a href="satire.html"><img src="images/article_satire_main_pic.png" alt="Read: drones in the tube"></a>
                     <div class="teaser-text">
                         <span class="tag">STORY</span>
                             <h3>Drones in the tube !</h3>
                             <p>Drones within the London Underground multiplying - what can be done? </p>
-                            <a href="article-template.html">Read more →</a>
+                            <a href="satire.html">Read more →</a>
                     </div>
                 </article>
+
+                 <article class="teaser">
+                   <a href="CleanView.html"> <img src="images/bin.png" alt="Read: Cleanview: smart bins"></a>
+                    <div class="teaser-text">
+                        <span class="tag">STORY</span>
+                            <h3>Clean View: The Future of Holborn’s Streets </h3>
+                            <p>"This is the natural next step" claims the London Council regarding the future of Holborn.</p>
+                            <a href="CleanView.html">Read more →</a>
+                    </div>
+                </article>
+
+                <article class="teaser">
+                    <a href="robot-trend.html"><img src="images/robot-trend.png" alt="Read: Robots are everywhere"> </a>
+                    <div class="teaser-text">
+                        <span class="tag">TREND</span>
+                            <h3>Robots are everywhere </h3>
+                            <p>Robots are finding their way into every facet of life</p>
+                            <a href="robot-trend.html">Read more →</a>
+                    </div>
+                </article>
+
+                
             </section>
 
-        <!--TODO: Add editorial filter buttons using js-->
+  
              
         <footer>
-            <b>Accesiblity Features:</b>
-            <!--TODO: add functional accesiblity features here
-            Tab movement around the website, changing font sizes, switch from light to dark mode manually-->
-            <!--TODO: add dark/ light theme integration-->
-            <p >Here we'll add a links to our github, about page, and apply all the acceesiblity features: <br />
-                Size of text <br />
-                Switching between light and dark mode <br />
-                A guide on how to use the keyboard features <br />
-                Add the about link
-            
-            </p>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
         </footer>
+
+        <script>
+        let fontSize = 100; // starting font size (%)
+
+        document.getElementById("increase-font").addEventListener("click", function () {
+            if (fontSize < 150) {
+                fontSize += 10;
+                document.documentElement.style.fontSize = fontSize + "%";
+            }
+        });
+
+        document.getElementById("decrease-font").addEventListener("click", function () {
+            if (fontSize > 80) {
+                fontSize -= 10;
+                document.documentElement.style.fontSize = fontSize + "%";
+            }
+
+        });
+    </script>
 
     </body>
 </html>

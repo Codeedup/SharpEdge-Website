@@ -1,5 +1,5 @@
 <!DOCTYPE html> 
-<html>
+<html lang="en">
     <head>
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
@@ -9,14 +9,13 @@
     </head>
     
    
-    <body> 
+    <body class="page-stories"> 
         
      <header>
         <nav class="top-nav">
 
-            <a href="index.html"><img id="logoImg" class="logoImg" src="images/logoImage.png"></a>
+            <a href="index.html"><img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return home with the logo"></a>
             <ul class="nav-links">
-
                 <li><a href="trends.html">Trends</a></li>
                 <li><a href="stories.html">Stories</a></li>
                 <li><a href="places.html">Places</a></li>
@@ -25,28 +24,95 @@
         </nav>
      </header>   
 
-     <!--TODO: Add a section containing all different trends included in our articles-->
-     <main class="aboutMain">
+     <main class="storiesMain">
     <h2>
-        About SharpEdge:
+        Trends shaping Holborn in 2036:
     </h2>
-    <!-- TODO: add place selection menu like on the index page -->
-    <img class="groupPhoto" src="images/teamPhoto.jpg" alt="Picture of the SharpEdge team">
-    
-    <p>Our mission is to provide a comprehensive guide on the Holborn area and how to naviagte the ever presenet changes that technology provides us. </p>
+
+    <h4>
+        Each trend is selected from real world signals
+    </h4>
+
+    <section class="mixed-feed-stories stories-page">
+                <article class="teaser">
+                    <a href="robot-trend.html"><img src="images/robot-trend.png" alt="Read: Robots are everywhere"></a>
+                    <div class="teaser-text">
+                        <span class="tag">ROBOTICS | TECH | ENTERTAINMENT</span>
+                            <h3>Robots are everywhere </h3>
+                            <p>Robots are finding their way into every fact of life </p>
+                            <a href="robot-trend.html">Read more →</a>
+                    </div>
+                </article>
+                <article class="teaser">
+                   <a href="trend-template.html"> <img src="images/robot-trend.png" alt="Template"></a>
+                    <div class="teaser-text">
+                        <span class="tag">AI | TECH | ENTERTAINMENT</span>
+                            <h3>Template page </h3>
+                            <p>Here you can fill out your trend template </p>
+                            <a href="trend-template.html">Read more →</a>
+                    </div>
+                </article>
+                <article class="teaser">
+                    <a href="ai-trend.html"><img src="images/ai-judge.png" alt="Read: AI is coming to the judiciary system"></a>
+                    <div class="teaser-text">
+                        <span class="tag">AI | TECH | LAW</span>
+                            <h3>AI is coming to the judiciary system </h3>
+                            <p>Strategic advantage or a new form of inequality? </p>
+                            <a href="ai-trend.html">Read more →</a>
+                    </div>
+                </article>
+                <article class="teaser">
+                    <a href="drone-trend.html"><img src="images/article2.png" alt="Read: The Drones are writing movies now ?!"></a>
+                    <div class="teaser-text">
+                        <span class="tag">DRONES | TECH | TFL</span>
+                            <h3>The Drones are writing a screenplay now !</h3>
+                            <p> Is it for TV or the big screen ?</p>
+                            <a href="drone-trend.html">Read more →</a>
+                    </div>
+                </article>
+    </section>
     </main>
         <footer>
-            <b>Accesiblity Features:</b>
-            <!--TODO: add functional accesiblity features here
-            Tab movement around the website, changing font sizes, switch from light to dark mode manually-->
-            <!--TODO: add dark/ light theme integration-->
-            <p >Here we'll add a links to our github, about page, and apply all the acceesiblity features: <br />
-                Size of text <br />
-                Switching between light and dark mode <br />
-                A guide on how to use the keyboard features
-            
-            </p>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
         </footer>
+
+        <script>
+            let fontSize = 100; // starting font size (%)
+
+            const increaseFontBtn = document.getElementById("increase-font");
+            const decreaseFontBtn = document.getElementById("decrease-font");
+
+            if (increaseFontBtn && decreaseFontBtn) {
+                increaseFontBtn.addEventListener("click", function () {
+                    if (fontSize < 150) {
+                        fontSize += 10;
+                        document.documentElement.style.fontSize = fontSize + "%";
+                    }
+                });
+
+                decreaseFontBtn.addEventListener("click", function () {
+                    if (fontSize > 80) {
+                        fontSize -= 10;
+                        document.documentElement.style.fontSize = fontSize + "%";
+                    }
+                });
+            }
+        </script>
 
     </body>
 </html>

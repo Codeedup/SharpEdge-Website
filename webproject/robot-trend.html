@@ -1,0 +1,185 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
+        <meta charset="UTF-8">
+        <title>SharpEdge</title>
+        <meta name ="viewport" content= "width=device-width, initial-scale=1">
+    </head>
+
+    <body class="trendBody"> 
+      
+     <header>
+        <nav class="top-nav">
+            <a href="index.html">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="return to home page">
+            </a>
+
+
+            <ul class="nav-links">
+                
+                <li><a href="trends.html">Trends</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+     </header>   
+    <main class="article1">  
+    <h2 class="h2Article1">
+        TREND: Robots are everywhere 
+        
+    </h2>
+    <section class="main-row">
+        <div class="main-left">
+            <a href="robot-trend.html"><img id="img2" class="main-img" src="images/robot-trend.png" alt="Humanoid robots participating in different every day tasks"></a>
+            <p class="caption">Image taken by Gemini</p>
+        </div>
+    
+        <aside class="main-right">
+            <blockquote class="quote">
+                // Robots are finding their way into every facet of life
+            </blockquote>
+            <p class="author">Author: Dylan Moffett</p>
+        </aside>
+    </section>
+
+
+    <section class="trend-page">
+        <h2 class="section-title">Trend Signals</h2>
+
+
+  <div class="signals-grid">
+
+
+    <article class="signal-card">
+      <img class="signal-img" src="images/china-robot.jpg" alt="Chinese kid playing with robot">
+
+      <div class="signal-body">
+        <div class="signal-meta">
+        </div>
+
+        <h3 class="signal-title">China spearheads robot usage</h3>
+        <p class="signal-desc">Humanoid robots have been getting adopted into normal life in China since 2026</p>
+      </div>
+    </article>
+
+
+    <article class="signal-card">
+      <img class="signal-img" src="images/waymo.webp" alt="Waymo taxi with sensors">
+
+      <div class="signal-body">
+
+        <h3 class="signal-title">Robot Taxis making headwind</h3>
+        <p class="signal-desc"> The spread of full robot taxi's spreading shows acceptance for robots</p>
+      </div>
+    </article>
+
+
+    <article class="signal-card">
+      <img class="signal-img" src="images/neoRobot.webp" alt="Image of the NEO robot in a kitchen">
+
+      <div class="signal-body">
+
+        <h3 class="signal-title">NEO Robot rolls out</h3>
+        <p class="signal-desc">Humanoid robots have been making their way into home</p>
+      </div>
+    </article>
+
+  </div>
+
+    </section>
+
+    <div class="writing">
+
+    <h3>
+        Narrative:
+    </h3>
+    <p class="paragraph">
+        What these signals show is that Humanoid robots are becoming part of our everyday life. The improvements in tech and adoption by other industries are clear reasons why this technology is spreading. What the implications of this are still not confirmed yet but many fear a change in service jobs, general human interaction, and a general more positive view on robots.
+    </p>
+
+    <h3>
+        What does this mean for Holborn?
+    </h3>
+    <p>
+        It may become second nature to see robots handing you that morning coffee on the way to work. The person squeezing against you in the tube may soon become a robot. That favorite worker of yours at Sainsbury's maybe become obsolete and replaced by AI. 
+        As local businesses begin adapting this technology Holborn may look a bit more like the cyberpunk futures explored in Star Wars and Bladerunner rather than your normal London street. 
+    </p>
+
+    <h3> 
+        Futures:
+    </h3>
+    <p>
+        1. The Trend Continues - Many people may be displaced by these robot workers, robots may find their way into our media and entertainment.
+    </p>
+    <p>
+        2. The Trend Stops - We may miss out on all the crucial help in the care sector. Due to the aging population we may need any help we can get.
+    </p>
+    <p>
+        3. The Trend Mutates - If things get out of hand we can find ourselves in a dystopian terminnator like world very quickly. It's important we don't let the robots have too much authority. 
+    </p>
+
+    <h3>
+        What is the end result:
+    </h3>
+
+    <p>
+        The major companies creating these robots will become unbelievably profitable but at the expense of displaced workers. Many families may be pushed out of Holborn due to their jobs being automated and replaced. Entertainment will become many times more interactive yet still push out others. Not to mention that the environemental impacts of pumping out such armies of robots are still being studied.
+    </p>
+
+     <h3>
+        Relevant Articles:
+    </h3>
+
+    <a href="article1.html"><p>Soane museum moves towards humanoid robot installations </p></a>
+
+    
+
+    </div>
+        <footer>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        let fontSize = 100; // starting font size (%)
+
+        const increaseFontBtn = document.getElementById("increase-font");
+        const decreaseFontBtn = document.getElementById("decrease-font");
+
+        if (increaseFontBtn && decreaseFontBtn) {
+            increaseFontBtn.addEventListener("click", function () {
+                if (fontSize < 150) {
+                    fontSize += 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+
+            decreaseFontBtn.addEventListener("click", function () {
+                if (fontSize > 80) {
+                    fontSize -= 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+        }
+    </script>
+
+    </body>
+</html>

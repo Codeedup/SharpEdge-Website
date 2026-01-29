@@ -1,5 +1,5 @@
 <!DOCTYPE html> 
-<html>
+<html lang="en">
     <head>
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
@@ -13,7 +13,7 @@
      <header>
         <nav class="top-nav">
             <a href="index.html">
-                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="SharpEdge Logo">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg">
             </a>
 
 
@@ -33,7 +33,7 @@
     </h2>
     <section class="main-row">
         <div class="main-left">
-            <a href="article1.html"><img id="img2" class="main-img" src="images/article1.png" border="5"></a>
+            <a href="article1.html"><img id="img2" class="main-img" src="images/article1.png" alt="This is an image for the template page"></a>
             <p class="caption">Image taken by Gemini</p>
         </div>
     
@@ -42,6 +42,7 @@
                 //    Insert little teaser headline
             </blockquote>
             <p class="author">Author: Dylan Moffett</p>
+            <p class="date">Jan 5, 2036</p>
         </aside>
     </section>
 
@@ -51,14 +52,47 @@
     </p>
     </div>
         <footer>
-            <b>Accesiblity Features:</b>
-            <p >Here we'll add a links to our github, about page, and apply all the acceesiblity features: <br />
-                Size of text <br />
-                Switching between light and dark mode <br />
-                A guide on how to use the keyboard features
-            
-            </p>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
         </footer>
     </main>
+
+    <script>
+        let fontSize = 100; // starting font size (%)
+
+        const increaseFontBtn = document.getElementById("increase-font");
+        const decreaseFontBtn = document.getElementById("decrease-font");
+
+        if (increaseFontBtn && decreaseFontBtn) {
+            increaseFontBtn.addEventListener("click", function () {
+                if (fontSize < 150) {
+                    fontSize += 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+
+            decreaseFontBtn.addEventListener("click", function () {
+                if (fontSize > 80) {
+                    fontSize -= 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+        }
+    </script>
+
     </body>
 </html>

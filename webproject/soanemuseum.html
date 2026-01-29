@@ -1,0 +1,161 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
+        <meta charset="UTF-8">
+        <title>SharpEdge</title>
+        <meta name ="viewport" content= "width=device-width, initial-scale=1">
+    </head>
+
+    <body class="trendBody"> 
+      
+     <header>
+        <nav class="top-nav">
+            <a href="index.html">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg">
+            </a>
+
+
+            <ul class="nav-links">
+                
+                <li><a href="trends.html">Trends</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+     </header>   
+    <main class="article1">  
+    <h2 class="h2Article1">
+        Sir John Soane's Museum
+        
+    </h2>
+    <section class="main-row">
+        <div class="main-left">
+            <a href="soanemuseum.html"><img id="img2" class="main-img" src="images/Soane_Museum.webp" alt="image of Lincoln's Inn one of the Inns of Court"></a>
+            <p class="caption">Image taken by Gemini</p>
+        </div>
+    
+        <aside class="main-right">
+            <blockquote class="quote">
+                // Holborn's most unique and Maximalist museum 
+            </blockquote>
+            <p class="author">Author: Dylan Moffett</p>
+        </aside>
+    </section>
+
+
+    <section class="place-page">
+        <h2 class="section-title">Quick facts</h2>
+
+
+  <div class="signals-grid">
+
+
+    <article class="signal-card">
+
+
+      <div class="signal-body">
+        <div class="signal-meta">
+        </div>
+
+        <h3 class="signal-title">TYPE: ENTERTAINMENT</h3>
+      </div>
+    </article>
+
+
+    <article class="signal-card">
+
+      <div class="signal-body">
+
+        <h3 class="signal-title">VIBE: Eclectic and unique</h3>
+      </div>
+    </article>
+
+
+    <article class="signal-card">
+
+      <div class="signal-body">
+
+        <h3 class="signal-title">BEST FOR: A relaxing littel escape into the past</h3>
+      </div>
+    </article>
+
+  </div>
+
+    </section>
+
+    <div class="writing">
+
+    <h3>
+        Introduction:
+    </h3>
+    <p class="paragraph">
+        Sir John Soane's Museum is where students, lawyers, and tourists alike can go and take in a moment of history. With the maximalist museum interior you will be sure to enjoy your stay in Holborn's most unique museum.
+    </p>
+
+    <h3>
+        NOW vs FUTURE 
+    </h3>
+    <p>
+        NOW: Packed walls, artifacts to the ceiling, and the life of Sir John Soane on display
+    </p>
+
+    <p>
+        2036: Robotic Sir John Soane explaining things in his home, AI voiceovers for items
+    </p>
+    <h3> 
+        Related Trends and stories
+    </h3>
+    <p>
+        <a href="robot-trend.html">Robots are everywhere</a> 
+    </p>
+      
+
+    </div>
+        <footer>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        let fontSize = 100; // starting font size (%)
+
+        const increaseFontBtn = document.getElementById("increase-font");
+        const decreaseFontBtn = document.getElementById("decrease-font");
+
+        if (increaseFontBtn && decreaseFontBtn) {
+            increaseFontBtn.addEventListener("click", function () {
+                if (fontSize < 150) {
+                    fontSize += 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+
+            decreaseFontBtn.addEventListener("click", function () {
+                if (fontSize > 80) {
+                    fontSize -= 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+        }
+    </script>
+
+    </body>
+</html>

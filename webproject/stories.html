@@ -1,5 +1,5 @@
 <!DOCTYPE html> 
-<html>
+<html lang="en">
     <head>
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
@@ -14,7 +14,7 @@
      <header>
         <nav class="top-nav">
 
-            <a href="index.html"><img id="logoImg" class="logoImg" src="images/logoImage.png"></a>
+            <a href="index.html"><img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg"></a>
             <ul class="nav-links">
                 <li><a href="trends.html">Trends</a></li>
                 <li><a href="stories.html">Stories</a></li>
@@ -31,7 +31,7 @@
 
     <section class="mixed-feed-stories stories-page">
                 <article class="teaser">
-                    <a href="article1.html"><img src="images/article1.png" alt="humanoid robots in an exhibition"></a>
+                    <a href="article1.html"><img src="images/article1.png" alt="Read: robots in an exhibition"></a>
                     <div class="teaser-text">
                         <span class="tag">STORY</span>
                             <h3>Soane museum moves towards humanoid robot installations </h3>
@@ -41,26 +41,88 @@
                 </article>
 
                 <article class="teaser">
-                    <img src="images/article2.png" alt="clutter underground platfrom with drones flying up ahead">
+                    <a href="satire.html"><img src="images/article_satire_main_pic.png" alt="Read: Drones in the tube"></a>
                     <div class="teaser-text">
                         <span class="tag">STORY</span>
-                            <h3>Drones in the tube !</h3>
+                            <h3>Drones within Holborn Underground Station</h3>
                             <p>Drones within the London Underground multiplying - what can be done? </p>
-                            <a href="article-template.html">Read more →</a>
+                            <a href="satire.html">Read more →</a>
                     </div>
                 </article>
-            </section>
+
+                <article class="teaser">
+                    <a href="AIlaw.html"><img src="images/aiLawyer.png" alt="Read: There is an Ai lawyer crisis happening right now"> </a>
+                    <div class="teaser-text">
+                        <span class="tag">STORY</span>
+                            <h3>There is an AI Lawyer crisis happening right now </h3>
+                            <p>AI Lawyer's are sentencing people based on their racist training data</p>
+                            <a href="AIlaw.html">Read more →</a>
+                    </div>
+                </article>
+
+                 <article class="teaser">
+                    <a href="CleanView.html"><img src="images/bin.png" alt="Read: CleanView the future of holborn's streets"> </a>
+                    <div class="teaser-text">
+                        <span class="tag">STORY</span>
+                            <h3>Clean View: The Future of Holborn’s Streets </h3>
+                            <p>// "This is the natural next step" claims the London Council regarding the future of Holborn.</p>
+                            <a href="CleanView.html">Read more →</a>
+                    </div>
+                </article>
+
+                <article class="teaser">
+                    <a href="robotassistant.html"><img src="images/robotassistant.jpg" alt="Street Robot Assistant"> </a>
+                    <div class="teaser-text">
+                        <span class="tag">STORY</span>
+                            <h3>Robot Assistance on Holborn Pavements</h3>
+                            <p>Robots are providing first aid, warning of hazards and alerting emergency services</p>
+                            <a href="robotassistant.html">Read more →</a>
+                    </div>
+                </article>
+
+    </section>
     </main>
         <footer>
-            <b>Accesiblity Features:</b>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
 
-            <p >Here we'll add a links to our github, about page, and apply all the acceesiblity features: <br />
-                Size of text <br />
-                Switching between light and dark mode <br />
-                A guide on how to use the keyboard features
-            
-            </p>
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
         </footer>
+
+        <script>
+            let fontSize = 100; // starting font size (%)
+
+            const increaseFontBtn = document.getElementById("increase-font");
+            const decreaseFontBtn = document.getElementById("decrease-font");
+
+            if (increaseFontBtn && decreaseFontBtn) {
+                increaseFontBtn.addEventListener("click", function () {
+                    if (fontSize < 150) {
+                        fontSize += 10;
+                        document.documentElement.style.fontSize = fontSize + "%";
+                    }
+                });
+
+                decreaseFontBtn.addEventListener("click", function () {
+                    if (fontSize > 80) {
+                        fontSize -= 10;
+                        document.documentElement.style.fontSize = fontSize + "%";
+                    }
+                });
+            }
+        </script>
 
     </body>
 </html>

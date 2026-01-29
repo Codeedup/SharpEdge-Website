@@ -1,0 +1,109 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
+        <meta charset="UTF-8">
+        <title>SharpEdge</title>
+        <meta name ="viewport" content= "width=device-width, initial-scale=1">
+    </head>
+
+    <body class="robotassistantBody"> 
+      
+     <header>
+        <nav class="top-nav">
+            <a href="index.html">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="SharpEdge Logo">
+            </a>
+
+
+            <ul class="nav-links">
+                
+                <li><a href="trends.html">Trends</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+     </header>   
+    <main class="article1">  
+    <h2 class="h2Article1">
+        Street Robot Assistance
+        
+    </h2>
+    <section class="main-row">
+        <div class="main-left">
+            <a href="robotassitant.html"><img id="img2" class="main-img" src="images/robotassistant.jpg" alt="A picture of a robot assistant" border="5"></a>
+            <p class="caption">Image taken by Gemini</p>
+        </div>
+    
+        <aside class="main-right">
+            <blockquote class="quote">
+                // Smarter Streets. Faster Care. Safer Holborn 
+            </blockquote>
+            <p class="author">Author: Immanuella Nwaozuzu</p>
+            <p class="date">Jan 25, 2036</p>
+        </aside>
+    </section>
+
+    <!--Main content-->> 
+        <div class="writing" id="main-content" tabindex="-1">
+        <p class="paragraph">
+            In Holborn, the pavements are actively patrolled by vigilant robot assistants that prioritise public safety. These machines can provide first aid, alert emergency services, and warn pedestrians of hazards. Since their implementation earlier this year, some locals have grown used to their presence, while others continue to express concerns about the ethics of AI usage. 
+        </p>
+
+        <p class="paragraph2">
+            On Monday, Chimamanda Ada, a 25-year-old commuter who is visually impaired, took a fall on her way to work. A nearby robot detected this, approached her and offered assistance: a first aid kit or call emergency services. The robot asked if she needed assistance and provided her with an option for a first aid kit or to call emergency services. It can respond to verbal responses or triggers to the button controls on its arms. Chimamanda told the robot she needed an ambulance after she dislocated her knee. The robot quickly assessed the situation, notified emergency services and physically administered first aid, providing an ice pack and painkiller to ease the discomfort.
+        </p>
+
+        <p class="paragraph3">
+            The robot analysed the surrounding area, identified a raised slab in the pavement that caused the fall and alerted pedestrians to prevent further incidents. This technology has proven to be an efficient assistant in emergencies and is accessible for pedestrians of all abilities. 
+        </p>
+    <h3> 
+        Related Trends and stories
+    </h3>
+    <p>
+        <a href="robot-trend.html">Robots are everywhere</a> 
+    </p>
+
+    </div>
+        <footer>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b> <!--accessibility buttons and keyboard shortcuts-->
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+    let fontSize = 100; // starting font size (%)
+
+    document.getElementById("increase-font").addEventListener("click", function () {
+        if (fontSize < 150) {
+            fontSize += 10;
+            document.documentElement.style.fontSize = fontSize + "%";
+        }
+    });
+
+    document.getElementById("decrease-font").addEventListener("click", function () {
+        if (fontSize > 80) {
+            fontSize -= 10;
+            document.documentElement.style.fontSize = fontSize + "%";
+        }
+
+    });
+    </script>
+    </body>
+</html>

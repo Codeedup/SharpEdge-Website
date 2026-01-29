@@ -1,0 +1,165 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
+        <meta charset="UTF-8">
+        <title>SharpEdge</title>
+        <meta name ="viewport" content= "width=device-width, initial-scale=1">
+    </head>
+
+    <body class="trendBody"> 
+      
+     <header>
+        <nav class="top-nav">
+            <a href="index.html">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg">
+            </a>
+
+
+            <ul class="nav-links">
+                
+                <li><a href="trends.html">Trends</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+     </header>   
+    <main class="article1">  
+    <h2 class="h2Article1">
+        The Inns of Court
+        
+    </h2>
+    <section class="main-row">
+        <div class="main-left">
+            <a href="inns.html"><img id="img2" class="main-img" src="images/inns.jpg" alt="Lincolns INN one of the Inns of Court"></a>
+            <p class="caption">Image from Lincoln's Inn</p>
+        </div>
+    
+        <aside class="main-right">
+            <blockquote class="quote">
+                // The key to unlocking Holborn's legal world
+            </blockquote>
+            <p class="author">Author: Dylan Moffett</p>
+        </aside>
+    </section>
+
+
+    <section class="place-page">
+        <h2 class="section-title">Quick facts</h2>
+
+
+  <div class="signals-grid">
+
+
+    <article class="signal-card">
+
+
+      <div class="signal-body">
+        <div class="signal-meta">
+        </div>
+
+        <h3 class="signal-title">TYPE: Historical/ Professional</h3>
+      </div>
+    </article>
+
+
+    <article class="signal-card">
+
+      <div class="signal-body">
+
+        <h3 class="signal-title">VIBE: Old timey and relaxing</h3>
+      </div>
+    </article>
+
+
+    <article class="signal-card">
+
+      <div class="signal-body">
+
+        <h3 class="signal-title">BEST FOR: A look at one of England's oldest institutions</h3>
+      </div>
+    </article>
+
+  </div>
+
+    </section>
+
+    <div class="writing">
+
+    <h3>
+        Introduction:
+    </h3>
+    <p class="paragraph">
+        The Inns of Court are not just where you become a barrister they are also charming bit of history and Tudor architecture. From famous legal names to the peaceful “secret” feel of the gardens the Inns have something for every visitor in Holborn.     
+    </p>
+
+    <h3>
+        NOW vs FUTURE 
+    </h3>
+    <p>
+        NOW: Barristers and judges walk the halls, procedures like calling to the bar take place 
+    </p>
+
+    <p>
+        2036: AI lawyers are presented in front of the hall and sworn in, Humanoid Robots roam the campus, drones roam the grounds 
+    </p>
+    <h3> 
+        Related Trends and stories
+    </h3>
+    <p>
+        <a href="robot-trend.html">Robots are everywhere</a> 
+    </p>
+
+    <p>
+        <a href="AIlaw.html">There is an AI Lawyer crisis happening right now </a>
+    </p>
+
+
+    </div>
+        <footer>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        let fontSize = 100; // starting font size (%)
+
+        const increaseFontBtn = document.getElementById("increase-font");
+        const decreaseFontBtn = document.getElementById("decrease-font");
+
+        if (increaseFontBtn && decreaseFontBtn) {
+            increaseFontBtn.addEventListener("click", function () {
+                if (fontSize < 150) {
+                    fontSize += 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+
+            decreaseFontBtn.addEventListener("click", function () {
+                if (fontSize > 80) {
+                    fontSize -= 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+        }
+    </script>
+
+    </body>
+</html>

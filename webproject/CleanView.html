@@ -1,0 +1,117 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
+        <meta charset="UTF-8">
+        <title>Clean View: Smart Bins - SharpEdge</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+
+    <body class="cleanview">
+
+      
+     <header>
+        <nav class="top-nav">
+            <a href="index.html">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg">
+            </a>
+            <ul class="nav-links">
+                <li><a href="trends.html">TRENDS</a></li>
+                <li><a href="stories.html">STORIES</a></li>
+                <li><a href="places.html">PLACES</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+            </ul>
+        </nav>
+     </header>   
+
+    <main class="article1">  
+        <h2 class="h2Article1">
+            Clean View: The Future of Holborn’s Streets
+        </h2>
+
+        <section class="main-row">
+            <div class="main-left">
+                <img id="img3" class="main-img" src="images/bin.png"  alt="Clean View Smart Bins">
+                <p class="caption">Image taken by Gemini</p>
+            </div>
+        
+            <aside class="main-right">
+                <blockquote class="quote">
+                    // "This is the natural next step" claims the London Council regarding the future of Holborn.
+                </blockquote>
+                <p class="author">Author: Brayan</p>
+                <p class="date">Jan 15, 2036</p>
+            </aside>
+        </section>
+
+        <div class="writing">
+            <p class="paragraph">
+                I recently sat down with a representative from the council to discuss a growing concern: as Holborn’s tech scene explodes, our physical streets are being left behind in the clutter. My proposal was simple we don't need more people watching the streets; we need the streets to watch themselves. 
+            </p>
+
+            <p class="paragraph2">
+                The council was initially skeptical, but after explaining the <b>Clean View</b> initiative, the mood changed. "This is exactly the kind of integration Holborn needs," they noted. The heart of this project is <b>Computer Vision (CV)</b>. Instead of a human officer constantly watching, we use smart cameras that can "see" and "understand" the street. 
+            </p>
+
+            <p class="paragraph3">
+                The cameras aren't hidden; they're built into things you already see on the street, like new smart lampposts or the next generation of recycling bins. The CV system uses advanced software, trained on millions of images, to recognize specific objects and actions:
+            </p>
+
+            <ul class="paragraph" style="list-style-type: square; margin-left: 20px;">
+                <li><b>Objects:</b> Recognizes cigarette butts, dropped water bottles, or incorrectly parked e scooters.</li>
+                <li><b>Actions:</b> Recognizes the action of someone dropping an object or leaving property in unauthorized areas.</li>
+            </ul>
+
+            <p class="paragraph">
+                The council and I agreed: by turning Holborn into a living, sensing environment, we can keep our neighborhood at the "Sharp Edge" of global tech hubs while keeping it cleaner than ever before.
+            </p>
+        </div>
+
+        <hr style="border: 0.5px solid #555454; margin: 40px 0;">
+
+        <footer>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        let fontSize = 100; // starting font size (%)
+
+        const increaseFontBtn = document.getElementById("increase-font");
+        const decreaseFontBtn = document.getElementById("decrease-font");
+
+        if (increaseFontBtn && decreaseFontBtn) {
+            increaseFontBtn.addEventListener("click", function () {
+                if (fontSize < 150) {
+                    fontSize += 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+
+            decreaseFontBtn.addEventListener("click", function () {
+                if (fontSize > 80) {
+                    fontSize -= 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+        }
+    </script>
+
+    </body>
+</html>
