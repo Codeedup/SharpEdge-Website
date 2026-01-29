@@ -1,0 +1,154 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap">
+        <meta charset="UTF-8">
+        <title>SharpEdge</title>
+        <meta name ="viewport" content= "width=device-width, initial-scale=1">
+    </head>
+
+    <body class="article1Body"> 
+      
+     <header>
+        <nav class="top-nav">
+            <a href="index.html">
+                <img id="logoImg" class="logoImg" src="images/logoImage.png" alt="Return to the home page with the logoImg">
+            </a>
+
+
+            <ul class="nav-links">
+                
+                <li><a href="trends.html">Trends</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+     </header>   
+    <main class="article1">  
+    <h2 class="h2Article1">
+        Access Denied  
+        
+    </h2>
+    <section class="main-row">
+        <div class="main-left">
+            <a href="article1.html"><img id="img2" class="main-img" src="images/Data_Centre.png" alt="This is an image for the template page"></a>
+            <p class="caption">Image taken by Gemini</p>
+        </div>
+    
+        <aside class="main-right">
+            <blockquote class="quote">
+                     Access Denied at the Civic Data Centre
+            </blockquote>
+            <p class="author">Author: Emre Duman</p>
+            <p class="date">June 17, 2035</p>
+        </aside>
+    </section>
+
+    <div class="writing">
+    <p class="paragraph">
+         <p class="paragraph">
+                At 8:42 a.m. yesterday, commuter Bob Harris stepped onto the platform at Holborn Station like he had done for years. Same route. Same train. This time, the barrier didn’t open. Instead, a calm blue message flashed across the glass gate: “You are not recognised by the Holborn Network. Please visit the Civic Data Centre.”
+            </p>
+
+            <p class="paragraph2">
+                “I honestly thought it was a glitch,” Bob told the Holborn Herald, standing outside the Civic Data Centre later that afternoon. “Then I realised—no, it’s not broken. I’m the one who’s been switched off.”
+            </p>
+
+            <p class="paragraph3">
+                Over the last decade, Holborn’s systems—cameras, travel cards, phone-based location services, and retail data—have merged into a single, city-wide network. Officials say it’s designed to keep the area efficient and safe: smoother travel, reduced crime, faster emergency response. But for Bob, who had disabled his location tracking app the week before, the network didn’t see safety. It saw absence.
+            </p>
+
+            <p class="paragraph">
+                “I couldn’t get on the train. My phone payment didn’t work in the shop. Even the café near my flat asked me to ‘reconnect to continue service,’” he said. “That’s when it hit me—I wasn’t just offline. I was locked out.”
+            </p>
+
+            <p class="paragraph2">
+                The Civic Data Centre sits in the heart of Holborn, a glass-and-steel building somewhere between a library and a tech hub. Inside, wall-sized screens glow with live statistics: crowd density, footfall heatmaps, transport flow. At a help desk, Bob spoke with Leila Morgan, a Civic Data Advisor.
+            </p>
+
+            <p class="paragraph3">
+                “So you’re saying I can’t live normally unless I’m tracked?” Bob asked. “No,” Leila replied. “What I’m saying is that reduced tracking comes with reduced access. It’s a choice.” “It doesn’t feel like a choice if I can’t even buy food.”
+            </p>
+
+            <p class="paragraph">
+                Leila showed Bob his data profile: travel routes, frequent locations, time patterns. Everything neatly logged. Everything optional—technically. “You can limit what’s collected,” she explained. “But you won’t be able to enter high-density zones, use automated transport, or access most retail services.”
+            </p>
+
+            <p class="paragraph2">
+                Bob stared at the screen. “So privacy is allowed,” he said quietly, “as long as you don’t need the city.”
+            </p>
+
+            <p class="paragraph3">
+                Outside the building, opinions were split. “I love it,” said Amira, a local shop owner. “The streets feel safer. I know if something happens, help is already on the way.” Others weren’t so sure. “It’s weird seeing your life reduced to dots on a screen,” said Jon, a student. “I’d rather not know how much they know.”
+            </p>
+
+            <p class="paragraph">
+                In the end, Bob re-enabled his location tracking. “I didn’t agree with it,” he said. “But I also didn’t have a real alternative.” By the evening, his travel card worked again. Shops accepted his payments. The city recognised him once more.
+            </p>
+
+            <p class="paragraph2">
+                Still, as he left the Civic Data Centre, Bob paused and looked back at the glowing screens behind the glass. “They say it’s for safety,” he said. “But I’ve never felt more watched—or more trapped.”
+            </p>
+
+            <p class="paragraph3">
+                As Holborn continues to refine its network, one question is becoming harder to avoid: in a city where everything is connected, is privacy still a right—or just another premium feature? For now, Holborn is safer than ever. Whether it’s freer is another story.
+            </p>
+
+            <h3> 
+                Related Trends and stories
+            </h3>
+
+            <p>
+                <a href="trends.html">Trends</a>
+            </p>
+
+        </div>
+    </p>
+    </div>
+        <footer>
+            <div class="accessibility-bar">
+                <b>Accessibility:</b>
+                <div class="accessibility-controls" aria-label="Font size controls">
+                    <button type="button" id="increase-font">Aa+</button>
+                    <button type="button" id="decrease-font">Aa-</button>
+                </div>
+            </div>
+
+            <div class="keyboard-shortcuts">
+                <a href="index.html" accesskey="h">Home (Alt + H)</a>
+                <a href="trends.html" accesskey="t">Trends (Alt + T)</a>
+                <a href="stories.html" accesskey="s">Stories (Alt + S)</a>
+                <a href="places.html" accesskey="p">Places (Alt + P)</a>
+                <a href="about.html" accesskey="a">About (Alt + A)</a>
+                <a href="https://git.arts.ac.uk/d-moffett0220251/DDA_Group_Project">Link to our GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        let fontSize = 100; // starting font size (%)
+
+        const increaseFontBtn = document.getElementById("increase-font");
+        const decreaseFontBtn = document.getElementById("decrease-font");
+
+        if (increaseFontBtn && decreaseFontBtn) {
+            increaseFontBtn.addEventListener("click", function () {
+                if (fontSize < 150) {
+                    fontSize += 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+
+            decreaseFontBtn.addEventListener("click", function () {
+                if (fontSize > 80) {
+                    fontSize -= 10;
+                    document.documentElement.style.fontSize = fontSize + "%";
+                }
+            });
+        }
+    </script>
+
+    </body>
+</html>
