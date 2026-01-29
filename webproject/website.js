@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 function scrollCarousel(distance) {
     const container = document.getElementById('scroll-container');
     
@@ -80,3 +81,35 @@ window.addEventListener("DOMContentLoaded", () => {
     document.documentElement.style.fontSize = currentFontSize + "%";
   }
 });
+=======
+(() => {
+  const root = document.getElementById("seSlider");
+  if (!root) return;
+
+  const track = root.querySelector(".se-track");
+  const slides = root.querySelectorAll(".se-slide");
+  const btnL = root.querySelector(".se-left");
+  const btnR = root.querySelector(".se-right");
+
+  let index = 0;
+
+  function update() {
+    const w = root.clientWidth;
+    track.style.transform = `translateX(-${index * w}px)`;
+  }
+
+  btnL.addEventListener("click", () => {
+    index = Math.max(0, index - 1);
+    update();
+  });
+
+  btnR.addEventListener("click", () => {
+    index = Math.min(slides.length - 1, index + 1);
+    update();
+  });
+
+  window.addEventListener("resize", update);
+  update();
+})();
+
+>>>>>>> e784a7abf2a31d80a92ff61f7c9b3ab27e370377
