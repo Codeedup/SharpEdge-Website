@@ -12,7 +12,7 @@
     <!--TODO: Generate correct images for stories-->
     <!--TODO: Maybe add different colors for pages?-->
     <!--TODO: Decide to use zoom or enlarge-->
-
+<script src="website.js" defer></script>
     <body class="page-home"> 
         
      <header>
@@ -39,11 +39,35 @@
         <!-- TODO add functioning carousel-->
          <!--TODO: create spot for title of story under the image -->
          <!-- TODO: move all of the style from this into the style.css sheet-->
-            <div  id="img" style="display: flex; justify-content: center; align-items: center; gap: 40px; margin-bottom: 20px;">
-                <img id="img1" src="https://placehold.co/300x300" border="5">
-                <a href="article1.html"><img id="img2" class="articleone" src="images/article1.png" border="5" alt="Image of robots working in a museum"></a>
-                <img id= "img3"src="https://placehold.co/300x300" border="5">   
-            </div>
+<!-- SharpEdge Slider -->
+<div class="se-slider" id="seSlider">
+  <button class="se-btn se-left" type="button" aria-label="Previous">‹</button>
+
+  <div class="se-track">
+    <a href="article1.html" class="se-slide">
+      <img src="images/article1.png" alt="Robots in a museum">
+    </a>
+
+    <a href="article-template.html" class="se-slide">
+      <img src="images/article2.png" alt="Drones in the tube">
+    </a>
+
+    <a href="places.html" class="se-slide">
+      <img src="images/Soane_Museum.webp" alt="Soane Museum">
+    </a>
+
+    <div class="se-slide">
+      <img src="https://placehold.co/1200x600" alt="Story 4">
+    </div>
+
+    <div class="se-slide">
+      <img src="https://placehold.co/1200x600" alt="Story 5">
+    </div>
+  </div>
+
+  <button class="se-btn se-right" type="button" aria-label="Next">›</button>
+</div>
+
 
             <h3>
                 <b>SharpEdge:</b> Connecting Holborn and tech, every day  
